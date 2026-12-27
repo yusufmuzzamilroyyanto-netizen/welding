@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102b50"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest">
+<title>HERMES WELDING | Login Username</title>
+
+<style>
+:root{--navy:#102b50;--blue:#1769aa;--blue2:#247fca;--pale:#edf5fc;--ink:#172b45;--muted:#718198;--line:#e4ebf3;--bg:#f4f7fb;--white:#fff;--green:#16845b;--red:#c74747}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink)}
+button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:10px 14px;background:var(--blue);color:white;font-weight:650}button.secondary{background:#eaf1f8;color:#24415f}button.danger{background:#fff0f0;color:#b53636}button:disabled{opacity:.5;cursor:not-allowed}
+.hidden{display:none!important}.login-wrap{min-height:100vh;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,#0d2748,#1769aa)}.login{width:min(430px,100%);background:white;border-radius:22px;padding:32px;box-shadow:0 24px 70px #061a333d}.brand-mark{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#1769aa,#42a5ef);display:grid;place-items:center;color:white;font-size:24px;font-weight:900}.login h1{font-size:22px;margin:16px 0 4px}.sub{color:var(--muted);font-size:13px}.field{display:grid;gap:6px;margin:14px 0}.field label{font-size:12px;font-weight:700;color:#52657d}.field input,.field select,.field textarea{width:100%;border:1px solid #d9e2ed;border-radius:9px;padding:11px 12px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:#4a94d1;box-shadow:0 0 0 3px #dceeff}.login button{width:100%;margin-top:10px}.error{color:#b53636;font-size:13px;margin-top:10px;min-height:18px}
+.app{display:flex;min-height:100vh}.sidebar{width:245px;background:var(--navy);color:#dbe8f7;padding:22px 15px;display:flex;flex-direction:column;flex-shrink:0}.logo{display:flex;gap:11px;align-items:center;padding:3px 9px 25px}.logo .brand-mark{width:38px;height:38px;border-radius:11px;font-size:19px}.logo strong{display:block;font-size:14px;letter-spacing:.5px}.logo small{color:#9db5d1;font-size:10px}.navlabel{font-size:10px;color:#89a4c4;font-weight:800;letter-spacing:1.3px;padding:12px 12px 7px}.nav button{display:flex;align-items:center;gap:11px;width:100%;background:transparent;color:#c5d5e8;text-align:left;margin:3px 0;padding:11px 12px;font-size:13px;font-weight:600}.nav button.active,.nav button:hover{background:#21466f;color:#fff}.nav .ico{width:18px;text-align:center}.sidebar-foot{margin-top:auto;padding:12px;color:#9db5d1;font-size:11px;line-height:1.6}
+.main{flex:1;min-width:0}.topbar{height:72px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px}.topbar h2{font-size:18px;margin:0}.user{display:flex;align-items:center;gap:10px;font-size:12px}.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#e3f1ff;color:#1769aa;font-weight:800}.user small{display:block;color:var(--muted);margin-top:2px}.content{padding:28px 30px;max-width:1450px;margin:auto}.welcome{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:22px}.welcome h1{font-size:23px;margin:0 0 5px}.welcome p{color:var(--muted);font-size:13px;margin:0}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:20px}.stat,.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:18px}.stat .slabel{font-size:12px;color:var(--muted)}.stat .num{font-size:25px;font-weight:800;margin:10px 0 4px}.stat .hint{font-size:11px;color:var(--muted)}.stat .symbol{float:right;background:var(--pale);color:var(--blue);width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:18px}.panel{margin-bottom:18px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.panel-head h3{margin:0;font-size:15px}.toolbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.toolbar input,.toolbar select{border:1px solid #dce5ef;border-radius:9px;padding:9px 11px;background:white;color:var(--ink);font-size:12px}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}th{text-align:left;color:#75849a;font-size:10px;letter-spacing:.5px;text-transform:uppercase;background:#f8fafc;padding:12px 10px;border-bottom:1px solid var(--line)}td{padding:12px 10px;border-bottom:1px solid #edf1f6}tr:last-child td{border-bottom:0}.pill{padding:5px 8px;border-radius:20px;font-size:10px;font-weight:750;background:#edf5fc;color:#23659d}.pill.low{background:#fff2df;color:#a66312}.pill.ok{background:#e8f7ef;color:#18774e}.actions{display:flex;gap:6px}.actions button{padding:6px 9px;font-size:11px}.muted{color:var(--muted)}.empty{padding:28px;text-align:center;color:var(--muted);font-size:13px}.notice{padding:12px 14px;border-radius:10px;background:#edf5fc;color:#315777;font-size:12px;margin-bottom:16px}.modal-bg{position:fixed;inset:0;background:#071a2d80;display:grid;place-items:center;padding:18px;z-index:10}.modal{background:white;width:min(520px,100%);border-radius:16px;padding:22px;max-height:90vh;overflow:auto;box-shadow:0 20px 60px #0003}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.modal-head h3{margin:0}.close{background:#eef2f7;color:#30455e;padding:6px 10px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.full{grid-column:1/-1}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.toast{position:fixed;bottom:22px;right:22px;background:#173b61;color:white;padding:12px 16px;border-radius:10px;z-index:20;box-shadow:0 8px 30px #0002;font-size:13px}.chartbar{height:9px;border-radius:9px;background:#e9f0f7;overflow:hidden}.chartbar span{display:block;height:100%;background:linear-gradient(90deg,#1769aa,#57a9e8)}.reportline{display:grid;grid-template-columns:140px 1fr 100px;align-items:center;gap:12px;margin:12px 0;font-size:12px}
+@media(max-width:900px){.sidebar{width:205px}.grid{grid-template-columns:repeat(2,1fr)}.content{padding:22px 18px}.topbar{padding:0 18px}}
+@media(max-width:620px){.app{display:block}.sidebar{width:auto;padding:10px;position:sticky;top:0;z-index:5}.logo{padding:4px 8px 8px}.navlabel,.sidebar-foot{display:none}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;width:auto;padding:9px 11px}.topbar{height:58px}.content{padding:16px 12px}.grid{gap:9px}.stat{padding:13px}.stat .num{font-size:20px}.welcome{display:block}.welcome button{margin-top:12px}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div id="loginView" class="login-wrap">
+ <div class="login">
+  <div class="brand-mark">H</div><h1>HERMES WELDING</h1><div class="sub">Logistics Management System</div>
+  <form id="loginForm" autocomplete="on">
+   <div class="field"><label for="username">Username</label><input id="username" name="username" type="text" placeholder="Masukkan username" required autocomplete="username" autocapitalize="none" spellcheck="false"></div>
+   <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" placeholder="Masukkan password" required autocomplete="current-password"></div>
+   <button id="loginBtn" type="submit">Masuk ke Sistem</button><div id="loginError" class="error" role="alert" aria-live="polite"></div>
+  </form>
+  <div class="sub" style="margin-top:16px;line-height:1.8">Akun awal:<br><b>manager</b> / Manager123<br><b>admin</b> / Admin123<br><b>gudang</b> / Gudang123<br></div>
+ </div>
+</div>
+<div id="appView" class="app hidden">
+ <aside class="sidebar">
+  <div class="logo"><div class="brand-mark">H</div><div><strong>HERMES WELDING</strong><small>LOGISTICS SYSTEM</small></div></div>
+  <div class="navlabel">MENU UTAMA</div>
+  <nav class="nav" id="nav">
+   <button data-page="dashboard" class="active"><span class="ico">▦</span>Dashboard</button>
+   <button data-page="items"><span class="ico">▤</span>Data Barang</button>
+   <button data-page="transactions"><span class="ico">⇄</span>Stok Masuk / Keluar</button>
+   <button data-page="reports" id="reportNav"><span class="ico">▥</span>Laporan & Rekap</button>
+  </nav>
+  <div class="sidebar-foot">Hermes Welding<br>Inventory & Warehouse Control<br>© 2026</div>
+ </aside>
+ <main class="main">
+  <header class="topbar"><h2 id="pageTitle">Dashboard</h2><div class="user"><div class="avatar" id="avatar">H</div><div><strong id="userName">Pengguna</strong><small id="userRole">Role</small></div><button class="secondary" id="logoutBtn">Keluar</button></div></header>
+  <div class="content" id="pageContent"></div>
+ </main>
+</div>
+<div id="modalRoot"></div><div id="toast" class="toast hidden"></div>
+<script>
+// HERMES WELDING - database lokal (IndexedDB-style persistence via localStorage)
+// Tidak memerlukan Supabase, email, atau koneksi internet untuk login.
+const DB_KEY = 'hermes_welding_local_db_v1';
+const AUTH_KEY = 'hermes_welding_local_session_v1';
+const DEFAULT_DB = {
+ users:[
+  {id:'u-manager',username:'manager',password:'Manager123',full_name:'Manager Hermes',role:'manager'},
+  {id:'u-admin',username:'admin',password:'Admin123',full_name:'Admin Staf Kantor',role:'admin'},
+  {id:'u-gudang',username:'gudang',password:'Gudang123',full_name:'Staf Gudang',role:'warehouse'}
+ ], categories:[{"id": "cat-bahan-las", "name": "Bahan Las"}, {"id": "cat-consumable", "name": "Consumable"}, {"id": "cat-apd", "name": "APD"}, {"id": "cat-gas-industri", "name": "Gas Industri"}, {"id": "cat-peralatan", "name": "Peralatan"}, {"id": "cat-material-besi", "name": "Material Besi"}], items:[{"id": "WLD-001", "code": "WLD-001", "name": "Kawat Las RB-26 2.6 mm", "category_id": "cat-bahan-las", "unit": "Kg", "unit_price": 28000, "stock": 75, "min_stock": 20, "is_active": true}, {"id": "WLD-002", "code": "WLD-002", "name": "Kawat Las LB-52 3.2 mm", "category_id": "cat-bahan-las", "unit": "Kg", "unit_price": 32000, "stock": 48, "min_stock": 15, "is_active": true}, {"id": "TL-001", "code": "TL-001", "name": "Mata Gerinda Potong 4 inch", "category_id": "cat-consumable", "unit": "Pcs", "unit_price": 8500, "stock": 120, "min_stock": 30, "is_active": true}, {"id": "TL-002", "code": "TL-002", "name": "Mata Gerinda Asah 4 inch", "category_id": "cat-consumable", "unit": "Pcs", "unit_price": 11000, "stock": 65, "min_stock": 20, "is_active": true}, {"id": "APD-001", "code": "APD-001", "name": "Sarung Tangan Las", "category_id": "cat-apd", "unit": "Pasang", "unit_price": 45000, "stock": 18, "min_stock": 10, "is_active": true}, {"id": "GAS-001", "code": "GAS-001", "name": "Gas Argon", "category_id": "cat-gas-industri", "unit": "Tabung", "unit_price": 250000, "stock": 8, "min_stock": 4, "is_active": true}, {"id": "TL-003", "code": "TL-003", "name": "Kacamata Safety", "category_id": "cat-apd", "unit": "Pcs", "unit_price": 18000, "stock": 32, "min_stock": 10, "is_active": true}], stock_transactions:[]
+};
+function readDB(){try{const saved=JSON.parse(localStorage.getItem(DB_KEY));if(saved&&saved.users&&saved.items){if(!Array.isArray(saved.categories))saved.categories=[];if(!Array.isArray(saved.stock_transactions))saved.stock_transactions=[];if(saved.categories.length===0&&saved.items.length===0){saved.categories=structuredClone(DEFAULT_DB.categories);saved.items=structuredClone(DEFAULT_DB.items);}return saved}}catch(e){}return structuredClone(DEFAULT_DB)}
+let localDB=readDB();
+function saveDB(){localStorage.setItem(DB_KEY,JSON.stringify(localDB))}
+if(!localStorage.getItem(DB_KEY))saveDB();
+const db={
+ auth:{
+  async signInWithPassword({email,password}){const username=String(email||'').split('@')[0].toLowerCase();const u=localDB.users.find(x=>x.username===username&&x.password===password);if(!u)return {data:{user:null},error:{message:'Username atau password salah'}};const user={id:u.id};localStorage.setItem(AUTH_KEY,JSON.stringify(user));return {data:{user},error:null}},
+  async signOut(){localStorage.removeItem(AUTH_KEY);return {error:null}},
+  async getSession(){let user=null;try{const v=JSON.parse(localStorage.getItem(AUTH_KEY));if(v)user=v}catch(e){}return {data:{session:user?{user}:null},error:null}},
+  onAuthStateChange(){return {data:{subscription:{unsubscribe(){}}}}}
+ },
+ from(table){return new LocalQuery(table)},
+ async rpc(name,args){if(name!=='record_stock_transaction')return {error:{message:'Perintah database tidak dikenal'}};const item=localDB.items.find(x=>String(x.id)===String(args.p_item_id));if(!item)return {error:{message:'Barang tidak ditemukan'}};const amount=Number(args.p_quantity);if(!Number.isFinite(amount)||amount<=0)return {error:{message:'Jumlah transaksi harus lebih dari nol'}};if(args.p_type==='out'&&Number(item.stock)<amount)return {error:{message:'Stok tidak mencukupi'}};item.stock=Number(item.stock)+(args.p_type==='in'?amount:-amount);localDB.stock_transactions.unshift({id:'tx-'+Date.now(),item_id:item.id,transaction_type:args.p_type,quantity:amount,notes:args.p_notes||null,reference_no:args.p_reference_no||null,created_at:new Date().toISOString()});saveDB();return {data:true,error:null}}
+};
+class LocalQuery{
+ constructor(table){this.table=table;this.mode='select';this.filters=[];this.sort=null;this.max=null;this.payload=null}
+ select(){this.mode='select';return this} eq(k,v){this.filters.push([k,String(v)]);return this} order(k,o={}){this.sort=[k,!!o.ascending];return this} limit(n){this.max=n;return this} insert(v){this.mode='insert';this.payload=v;return this} update(v){this.mode='update';this.payload=v;return this}
+ async execute(){let rows=localDB[this.table];if(!Array.isArray(rows))return {data:null,error:{message:'Tabel tidak ditemukan: '+this.table}};
+  if(this.mode==='insert'){const vals=Array.isArray(this.payload)?this.payload:[this.payload];for(const v of vals)rows.push({...v,id:v.id||this.table.slice(0,-1)+'-'+Date.now()});saveDB();return {data:vals,error:null}}
+  let selected=rows.filter(r=>this.filters.every(([k,v])=>String(r[k])===v));
+  if(this.mode==='update'){selected.forEach(r=>Object.assign(r,this.payload));saveDB();return {data:selected,error:null}}
+  if(this.sort){const [k,asc]=this.sort;selected.sort((a,b)=>{const x=a[k]??'',y=b[k]??'';return (x>y?1:x<y?-1:0)*(asc?1:-1)})}
+  if(this.max!==null)selected=selected.slice(0,this.max);
+  const data=selected.map(r=>{const x={...r};if(this.table==='items'){x.categories=localDB.categories.find(c=>String(c.id)===String(r.category_id))?{name:localDB.categories.find(c=>String(c.id)===String(r.category_id)).name}:null}if(this.table==='stock_transactions'){const it=localDB.items.find(i=>String(i.id)===String(r.item_id));x.items=it?{name:it.name,code:it.code,unit:it.unit}:null}return x});
+  return {data,error:null};
+ }
+ then(resolve,reject){return this.execute().then(resolve,reject)}
+}
+let currentUser=null, profile=null, items=[], categories=[], transactions=[], page="dashboard";
+const $=id=>document.getElementById(id);
+const money=n=>new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(n||0));
+const qty=n=>new Intl.NumberFormat('id-ID',{maximumFractionDigits:3}).format(Number(n||0));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const roleName=r=>({manager:'Manajer',admin:'Admin Staf Kantor',warehouse:'Staf Gudang'}[r]||r);
+function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),3200)}
+function fail(e){console.error(e);toast(e?.message||'Terjadi kesalahan')}
+function canManage(){return ['manager','admin'].includes(profile?.role)}
+function isManager(){return profile?.role==='manager'}
+async function loadProfile(){const u=localDB.users.find(x=>x.id===currentUser.id);if(!u)throw new Error('Akun tidak ditemukan pada database lokal.');profile={id:u.id,full_name:u.full_name,role:u.role}}
+async function loadData(){const a=await db.from('items').select('*,categories(name)').eq('is_active',true).order('name');const b=await db.from('categories').select('*').order('name');const c=await db.from('stock_transactions').select('*,items(name,code,unit)').order('created_at',{ascending:false}).limit(100);if(a.error)throw a.error;if(b.error)throw b.error;items=a.data||[];categories=b.data||[];transactions=c.data||[]}
+function showApp(){$('loginView').classList.add('hidden');$('appView').classList.remove('hidden');$('userName').textContent=profile.full_name;$('userRole').textContent=roleName(profile.role);$('avatar').textContent=(profile.full_name||'H').charAt(0).toUpperCase();$('reportNav').classList.toggle('hidden',!isManager());document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('hidden',b.dataset.page==='reports'&&!isManager()))}
+async function refresh(){await loadData();render()}
+function setPage(p){if(p==='reports'&&!isManager())return;page=p;document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));render()}
+document.querySelectorAll('#nav button').forEach(b=>b.addEventListener('click',()=>setPage(b.dataset.page)));
+let failedLoginAttempts=0,loginLockedUntil=0,loginLockTimer=null;
+function clearLoginFields(){$('username').value='';$('password').value='';$('username').focus()}
+function setLoginButton(label,disabled){$('loginBtn').textContent=label;$('loginBtn').disabled=disabled}
+function updateLoginLock(){const seconds=Math.max(0,Math.ceil((loginLockedUntil-Date.now())/1000));if(seconds>0){$('loginError').textContent=`Terlalu banyak percobaan gagal. Coba lagi dalam ${seconds} detik.`;setLoginButton(`Tunggu ${seconds} detik`,true);return}clearInterval(loginLockTimer);loginLockTimer=null;loginLockedUntil=0;$('loginError').textContent='Silakan coba login kembali.';setLoginButton('Masuk ke Sistem',false)}
+function failedLogin(message){failedLoginAttempts++;clearLoginFields();if(failedLoginAttempts>=3){loginLockedUntil=Date.now()+30000;$('loginError').textContent='Username atau password salah 3 kali. Login dikunci selama 30 detik.';setLoginButton('Tunggu 30 detik',true);clearInterval(loginLockTimer);loginLockTimer=setInterval(updateLoginLock,1000)}else{$('loginError').textContent=message||`Username atau password salah. Percobaan ${failedLoginAttempts} dari 3.`;setLoginButton('Masuk ke Sistem',false)}}
+$('loginForm').addEventListener('submit',async e=>{e.preventDefault();if(Date.now()<loginLockedUntil){updateLoginLock();return}const username=$('username').value.trim().toLowerCase();const password=$('password').value;$('loginError').textContent='';if(!username||!password){failedLogin();return}setLoginButton('Memeriksa akun...',true);try{const {data,error}=await db.auth.signInWithPassword({email:username+'@local.hermes',password});if(error||!data?.user){failedLogin('Username atau password salah. Periksa kembali.');return}currentUser=data.user;await loadProfile();await refresh();failedLoginAttempts=0;loginLockedUntil=0;clearInterval(loginLockTimer);loginLockTimer=null;$('loginError').textContent='';clearLoginFields();showApp();setPage('dashboard')}catch(err){console.error(err);await db.auth.signOut();currentUser=null;profile=null;failedLogin('Terjadi kesalahan saat membuka database lokal.')}finally{if($('appView').classList.contains('hidden')&&Date.now()>=loginLockedUntil)setLoginButton('Masuk ke Sistem',false)}});
+$('logoutBtn').onclick=async()=>{await db.auth.signOut();currentUser=null;profile=null;$('appView').classList.add('hidden');$('loginView').classList.remove('hidden');$('loginError').textContent=''};
+function render(){const titles={dashboard:'Dashboard',items:'Data Barang',transactions:'Stok Masuk / Keluar',reports:'Laporan & Rekap'};$('pageTitle').textContent=titles[page];if(page==='dashboard')renderDashboard();if(page==='items')renderItems();if(page==='transactions')renderTransactions();if(page==='reports')renderReports()}
+function renderDashboard(){
+ const total=items.length,stock=items.reduce((s,x)=>s+Number(x.stock),0),value=items.reduce((s,x)=>s+Number(x.stock)*Number(x.unit_price),0),low=items.filter(x=>Number(x.stock)<=Number(x.min_stock)).length;
+ $('pageContent').innerHTML=`<div class="welcome"><div><h1>Selamat datang, ${esc(profile.full_name)}</h1><p>Ringkasan persediaan logistik Hermes Welding hari ini.</p></div><span class="pill ok">● Sistem terhubung</span></div>
+ <div class="grid">
+ <div class="stat"><span class="symbol">▤</span><div class="slabel">Jenis Barang Aktif</div><div class="num">${total}</div><div class="hint">Master barang</div></div>
+ <div class="stat"><span class="symbol">▦</span><div class="slabel">Total Kuantitas Stok</div><div class="num">${qty(stock)}</div><div class="hint">Akumulasi unit barang</div></div>
+ <div class="stat"><span class="symbol">◈</span><div class="slabel">Peringatan Stok Minimum</div><div class="num">${low}</div><div class="hint">Barang perlu diperiksa</div></div>
+ <div class="stat"><span class="symbol">Rp</span><div class="slabel">Nilai Persediaan</div><div class="num" style="font-size:20px">${money(value)}</div><div class="hint">Stok × harga satuan</div></div></div>
+ <div class="panel"><div class="panel-head"><h3>Barang dengan stok menipis</h3><button class="secondary" onclick="setPage('items')">Lihat semua</button></div>${low?`<div class="table-wrap"><table><thead><tr><th>Kode</th><th>Nama Barang</th><th>Stok</th><th>Minimum</th><th>Status</th></tr></thead><tbody>${items.filter(x=>Number(x.stock)<=Number(x.min_stock)).map(x=>`<tr><td>${esc(x.code)}</td><td>${esc(x.name)}</td><td>${qty(x.stock)} ${esc(x.unit)}</td><td>${qty(x.min_stock)}</td><td><span class="pill low">Stok rendah</span></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">Tidak ada barang di bawah batas stok minimum.</div>'}</div>
+ <div class="panel"><div class="panel-head"><h3>Transaksi terbaru</h3><button class="secondary" onclick="setPage('transactions')">Buka transaksi</button></div>${transactionTable(transactions.slice(0,5),false)}</div>`;
+}
+function transactionTable(rows,showUser=true){if(!rows.length)return '<div class="empty">Belum ada transaksi.</div>';return `<div class="table-wrap"><table><thead><tr><th>Tanggal</th><th>Barang</th><th>Jenis</th><th>Jumlah</th><th>Catatan</th></tr></thead><tbody>${rows.map(t=>`<tr><td>${new Date(t.created_at).toLocaleString('id-ID')}</td><td>${esc(t.items?.name||'-')}<div class="muted">${esc(t.items?.code||'')}</div></td><td><span class="pill ${t.transaction_type==='in'?'ok':'low'}">${t.transaction_type==='in'?'Barang masuk':'Barang keluar'}</span></td><td>${qty(t.quantity)} ${esc(t.items?.unit||'')}</td><td>${esc(t.notes||'-')}</td></tr>`).join('')}</tbody></table></div>`}
+function renderItems(){
+ $('pageContent').innerHTML=`<div class="welcome"><div><h1>Master Data Barang</h1><p>Kelola perlengkapan, material, harga, dan batas minimum stok.</p></div>${canManage()?'<button onclick="openItemModal()">＋ Tambah Barang</button>':''}</div>
+ <div class="panel"><div class="panel-head"><h3>Daftar persediaan</h3><div class="toolbar"><input id="itemSearch" placeholder="Cari kode / nama barang..." oninput="filterItems()"><select id="catFilter" onchange="filterItems()"><option value="">Semua kategori</option>${categories.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('')}</select></div></div><div id="itemsTable">${itemsTable(items)}</div></div>`;
+}
+function itemsTable(rows){if(!rows.length)return '<div class="empty">Data barang tidak ditemukan.</div>';return `<div class="table-wrap"><table><thead><tr><th>Kode</th><th>Nama Barang</th><th>Kategori</th><th>Harga Satuan</th><th>Stok</th><th>Minimum</th><th>Status</th>${canManage()?'<th>Aksi</th>':''}</tr></thead><tbody>${rows.map(x=>`<tr><td><strong>${esc(x.code)}</strong></td><td>${esc(x.name)}</td><td>${esc(x.categories?.name||'-')}</td><td>${money(x.unit_price)}</td><td>${qty(x.stock)} ${esc(x.unit)}</td><td>${qty(x.min_stock)}</td><td><span class="pill ${Number(x.stock)<=Number(x.min_stock)?'low':'ok'}">${Number(x.stock)<=Number(x.min_stock)?'Stok rendah':'Aman'}</span></td>${canManage()?`<td><div class="actions"><button class="secondary" onclick="openItemModal('${x.id}')">Edit</button><button class="danger" onclick="deleteItem('${x.id}')">Hapus</button></div></td>`:''}</tr>`).join('')}</tbody></table></div>`}
+function filterItems(){const q=$('itemSearch').value.toLowerCase(),cat=$('catFilter').value;const rows=items.filter(x=>(!cat||String(x.category_id)===cat)&&(`${x.code} ${x.name}`.toLowerCase().includes(q)));$('itemsTable').innerHTML=itemsTable(rows)}
+function openItemModal(id){if(!canManage())return;const x=items.find(a=>a.id===id)||{};$('modalRoot').innerHTML=`<div class="modal-bg" onclick="if(event.target===this)closeModal()"><div class="modal"><div class="modal-head"><h3>${id?'Edit Barang':'Tambah Barang'}</h3><button class="close" onclick="closeModal()">✕</button></div><form id="itemForm"><div class="form-grid">
+ <div class="field"><label>Kode Barang</label><input name="code" required value="${esc(x.code||'')}"></div>
+ <div class="field"><label>Satuan</label><input name="unit" required placeholder="Pcs / Kg / Tabung" value="${esc(x.unit||'')}"></div>
+ <div class="field full"><label>Nama Barang</label><input name="name" required value="${esc(x.name||'')}"></div>
+ <div class="field"><label>Kategori</label><select name="category_id"><option value="">Pilih kategori</option>${categories.map(c=>`<option value="${c.id}" ${String(x.category_id||'')===String(c.id)?'selected':''}>${esc(c.name)}</option>`).join('')}</select></div>
+ <div class="field"><label>Harga Satuan (Rp)</label><input name="unit_price" type="number" min="0" step="0.01" required value="${x.unit_price??0}"></div>
+ <div class="field"><label>Stok Minimum</label><input name="min_stock" type="number" min="0" step="0.001" required value="${x.min_stock??0}"></div>
+ ${id?'<div class="field"><label>Stok saat ini</label><input disabled value="'+qty(x.stock)+' (ubah melalui transaksi stok)"></div>':''}
+ </div><div class="modal-actions"><button type="button" class="secondary" onclick="closeModal()">Batal</button><button>Simpan</button></div></form></div></div>`;
+ $('itemForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),data={code:f.get('code').trim(),name:f.get('name').trim(),unit:f.get('unit').trim(),category_id:f.get('category_id')?Number(f.get('category_id')):null,unit_price:Number(f.get('unit_price')),min_stock:Number(f.get('min_stock')),is_active:true};try{const res=id?await db.from('items').update(data).eq('id',id):await db.from('items').insert(data);if(res.error)throw res.error;closeModal();await refresh();toast('Data barang berhasil disimpan')}catch(err){fail(err)}};
+}
+async function deleteItem(id){if(!canManage())return;if(!confirm('Hapus/nonaktifkan barang ini? Riwayat transaksi yang sudah ada dapat membatasi penghapusan.'))return;try{const {error}=await db.from('items').update({is_active:false}).eq('id',id);if(error)throw error;await refresh();toast('Barang dinonaktifkan')}catch(e){fail(e)}}
+function renderTransactions(){
+ $('pageContent').innerHTML=`<div class="welcome"><div><h1>Transaksi Stok</h1><p>Catat penerimaan barang dan pemakaian barang logistik.</p></div><button onclick="openTxModal()">＋ Catat Transaksi</button></div>
+ <div class="notice">Stok akan diperbarui otomatis. Sistem menolak transaksi keluar jika jumlah melebihi stok tersedia.</div>
+ <div class="panel"><div class="panel-head"><h3>Riwayat transaksi</h3><span class="muted" style="font-size:11px">100 transaksi terakhir yang dapat Anda akses</span></div>${transactionTable(transactions)}</div>`;
+}
+function openTxModal(){if(!items.length){toast('Belum ada barang aktif');return}$('modalRoot').innerHTML=`<div class="modal-bg" onclick="if(event.target===this)closeModal()"><div class="modal"><div class="modal-head"><h3>Catat Transaksi Stok</h3><button class="close" onclick="closeModal()">✕</button></div><form id="txForm">
+ <div class="field"><label>Barang</label><select name="item_id" required>${items.map(x=>`<option value="${x.id}">${esc(x.code)} — ${esc(x.name)} (stok: ${qty(x.stock)} ${esc(x.unit)})</option>`).join('')}</select></div>
+ <div class="form-grid"><div class="field"><label>Jenis Transaksi</label><select name="type"><option value="in">Barang masuk</option><option value="out">Barang keluar / terpakai</option></select></div><div class="field"><label>Jumlah</label><input name="quantity" type="number" min="0.001" step="0.001" required></div></div>
+ <div class="field"><label>Nomor Referensi (opsional)</label><input name="reference_no" placeholder="No. dokumen / permintaan"></div><div class="field"><label>Catatan</label><textarea name="notes" rows="2" placeholder="Keterangan transaksi"></textarea></div>
+ <div class="modal-actions"><button type="button" class="secondary" onclick="closeModal()">Batal</button><button>Simpan Transaksi</button></div></form></div></div>`;
+ $('txForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);try{const {error}=await db.rpc('record_stock_transaction',{p_item_id:f.get('item_id'),p_type:f.get('type'),p_quantity:Number(f.get('quantity')),p_notes:f.get('notes')||null,p_reference_no:f.get('reference_no')||null});if(error)throw error;closeModal();await refresh();toast('Transaksi berhasil dicatat dan stok diperbarui')}catch(err){fail(err)}};
+}
+function renderReports(){if(!isManager())return;const value=items.reduce((s,x)=>s+Number(x.stock)*Number(x.unit_price),0),inQty=transactions.filter(t=>t.transaction_type==='in').reduce((s,t)=>s+Number(t.quantity),0),outQty=transactions.filter(t=>t.transaction_type==='out').reduce((s,t)=>s+Number(t.quantity),0);const max=Math.max(1,...items.map(x=>Number(x.stock)));
+ $('pageContent').innerHTML=`<div class="welcome"><div><h1>Laporan & Rekap Persediaan</h1><p>Ringkasan nilai barang, kondisi stok, dan aktivitas transaksi.</p></div><button class="secondary" onclick="window.print()">Cetak Laporan</button></div>
+ <div class="grid"><div class="stat"><div class="slabel">Total Nilai Persediaan</div><div class="num" style="font-size:20px">${money(value)}</div><div class="hint">Berdasarkan harga master barang</div></div><div class="stat"><div class="slabel">Total Jenis Barang</div><div class="num">${items.length}</div><div class="hint">Barang aktif</div></div><div class="stat"><div class="slabel">Kuantitas Masuk</div><div class="num">${qty(inQty)}</div><div class="hint">Dari transaksi yang dapat diakses</div></div><div class="stat"><div class="slabel">Kuantitas Keluar</div><div class="num">${qty(outQty)}</div><div class="hint">Dari transaksi yang dapat diakses</div></div></div>
+ <div class="panel"><div class="panel-head"><h3>Komposisi stok per barang</h3></div>${items.map(x=>`<div class="reportline"><div>${esc(x.name)}</div><div class="chartbar"><span style="width:${Math.max(2,Number(x.stock)/max*100)}%"></span></div><strong style="text-align:right">${qty(x.stock)} ${esc(x.unit)}</strong></div>`).join('')}</div>
+ <div class="panel"><div class="panel-head"><h3>Rekap nilai setiap barang</h3></div><div class="table-wrap"><table><thead><tr><th>Kode</th><th>Nama Barang</th><th>Stok</th><th>Harga Satuan</th><th>Nilai Persediaan</th></tr></thead><tbody>${items.map(x=>`<tr><td>${esc(x.code)}</td><td>${esc(x.name)}</td><td>${qty(x.stock)} ${esc(x.unit)}</td><td>${money(x.unit_price)}</td><td><strong>${money(Number(x.stock)*Number(x.unit_price))}</strong></td></tr>`).join('')}</tbody></table></div></div>`;
+}
+function closeModal(){$('modalRoot').innerHTML=''}
+(async()=>{const {data}=await db.auth.getSession();if(data.session?.user){currentUser=data.session.user;try{await loadProfile();await refresh();showApp();setPage('dashboard')}catch(e){console.error(e);await db.auth.signOut();currentUser=null}}})();
+</script>
+<script>if("serviceWorker" in navigator && location.protocol.startsWith("http")){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(console.error));}</script>
+</body></html>
